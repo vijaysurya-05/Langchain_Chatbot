@@ -10,3 +10,4 @@ sentence-transformers
 chromadb
 torch
 huggingface-hub
+protobuf==3.20.3
